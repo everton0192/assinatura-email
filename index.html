@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerador de Assinatura Profissional</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Gerador de Assinatura de E-mail</h1>
+        <p class="intro">
+            Este projeto foi criado para ajudar profissionais a gerarem assinaturas de e-mail modernas e personalizadas,
+            com poucos cliques. Basta preencher os campos abaixo, visualizar o resultado em tempo real e copiar o HTML
+            para colar no seu Gmail, Outlook ou outro serviço. Ideal para dar um toque profissional aos seus e-mails.
+            <br><br>
+            <strong>Projeto desenvolvido por Everton Adriano para compor seu portfólio pessoal em HTML, CSS e JavaScript
+                puro.</strong>
+        </p>
+
+        <form id="signatureForm">
+            <input type="text" id="name" placeholder="Nome completo" required />
+            <input type="text" id="role" placeholder="Cargo" required />
+            <input type="tel" id="phone" placeholder="Telefone" />
+            <input type="email" id="email" placeholder="E-mail" />
+            <input type="url" id="linkedin" placeholder="LinkedIn (URL)" />
+            <input type="color" id="color" value="#003366" />
+            <input type="file" id="photo" accept="image/*" />
+            <button type="button" onclick="copyHTML()">Copiar HTML</button>
+        </form>
+
+        <h2>Pré-visualização:</h2>
+        <div id="preview" class="signature-preview"></div>
+    </div>
+
+    <footer class="site-footer">
+        <p>Desenvolvido por Everton Adriano • Projeto open-source</p>
+        <p><a href="https://github.com/everton0192" target="_blank">Ver no GitHub</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
